@@ -1,0 +1,24 @@
+api:
+  provider: "deepseek"
+  api_key: "REPLACE_WITH_YOUR_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+  temperature: 0.2
+  max_tokens: 2000
+  max_retries: 3
+
+hpc:
+  host: "cluster.example.com"
+  port: 22
+  username: "cluster_user"
+  key_path: "/path/to/your/private_key"
+  connect_timeout: 15
+  command_timeout: 60
+
+settings:
+  log_level: "INFO"
+  confirm_before_exec: true
+  max_iterations: 30
+  log_tail_lines: 100
+  polling_interval: 20
+  async_submit: false
